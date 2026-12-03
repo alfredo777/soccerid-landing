@@ -34,7 +34,11 @@ document.addEventListener('DOMContentLoaded', () => {
         "https://www.youtube.com/watch?v=_OfmyXbft14",
         "https://www.youtube.com/watch?v=RjpQ9V_FgaU",
         "https://www.youtube.com/watch?v=N_70A_yp1Us",
-        "https://www.youtube.com/watch?v=Nbfn2dO4Zqs"
+        "https://www.youtube.com/watch?v=Nbfn2dO4Zqs",
+        "https://www.youtube.com/watch?v=U8O0sr1gDKk",
+        "https://www.youtube.com/watch?v=96RxPzt50Jc",
+        "https://www.youtube.com/watch?v=SizYzzLWRpA",
+        "https://www.youtube.com/watch?v=9SDAdFNfU7U"
     ];
 
     const audiosData = [
